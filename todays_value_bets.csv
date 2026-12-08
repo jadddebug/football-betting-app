@@ -1,4 +1,1 @@
 Date,League,Home,Away,P_Home,P_Draw,P_Away,xG_Home,xG_Away,Score,P_Over25,P_BTTS,P_HT_Home,P_HT_Draw,P_HT_Away,Odd_Home,Odd_Draw,Odd_Away,Odd_Over25,BestMarket,BestEV,ValueBet,RatingsFound
-2026-12-07 17:30,Serie A,Venezia,Sassuolo,0.457,0.28,0.262,1.57,1.27,1-0,0.54,0.57,0.322,0.432,0.246,2.2,3.4,3.25,1.73,Home win,0.006,False,True
-2026-12-07 19:45,Serie A,Fiorentina,Cagliari,0.537,0.249,0.214,1.73,1.04,1-0,0.522,0.531,0.397,0.432,0.171,1.67,3.8,5.25,1.73,Away win,0.124,True,True
-2026-12-07 20:00,La Liga,Sevilla,Malaga,0.736,0.15,0.114,2.23,0.8,2-0,0.581,0.491,0.589,0.324,0.088,1.42,4.5,7.5,1.8,Over 2.5 goals,0.046,False,True
