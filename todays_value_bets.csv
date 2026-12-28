@@ -1,4 +1,1 @@
 Date,League,Home,Away,P_Home,P_Draw,P_Away,xG_Home,xG_Away,Score,P_Over25,P_BTTS,P_HT_Home,P_HT_Draw,P_HT_Away,Odd_Home,Odd_Draw,Odd_Away,Odd_Over25,BestMarket,BestEV,ValueBet,RatingsFound
-2026-12-27 14:00,Premier League,Coventry,Chelsea,0.141,0.197,0.662,1.05,2.06,1-2,0.599,0.567,0.216,0.367,0.416,4.5,4.5,1.65,1.53,Away win,0.093,True,True
-2026-12-27 16:30,Premier League,Man United,Nott'm Forest,0.446,0.271,0.283,1.79,1.26,2-1,0.589,0.598,0.412,0.398,0.191,1.95,3.8,3.6,1.62,Draw,0.031,False,True
-2026-12-27 19:00,Premier League,Crystal Palace,Arsenal,0.046,0.106,0.847,0.84,3.17,0-3,0.753,0.543,0.159,0.328,0.513,7.0,4.75,1.44,1.57,Away win,0.22,True,True
