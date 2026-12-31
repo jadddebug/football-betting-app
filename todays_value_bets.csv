@@ -1,8 +1,1 @@
 Date,League,Home,Away,P_Home,P_Draw,P_Away,xG_Home,xG_Away,Score,P_Over25,P_BTTS,P_HT_Home,P_HT_Draw,P_HT_Away,Odd_Home,Odd_Draw,Odd_Away,Odd_Over25,BestMarket,BestEV,ValueBet,RatingsFound
-2026-12-30 19:30,Premier League,Coventry,Brentford,0.153,0.216,0.632,1.06,2.05,1-2,0.599,0.57,0.223,0.381,0.396,4.2,4.1,1.75,1.62,Away win,0.105,True,True
-2026-12-30 19:30,Premier League,Crystal Palace,Bournemouth,0.181,0.246,0.573,1.11,2.01,1-2,0.602,0.58,0.197,0.405,0.398,3.6,3.75,2.0,1.67,Away win,0.146,True,True
-2026-12-30 19:30,Premier League,Fulham,Arsenal,0.054,0.134,0.812,0.95,2.47,0-2,0.658,0.559,0.154,0.313,0.533,6.5,4.33,1.5,1.73,Away win,0.219,True,True
-2026-12-30 19:30,Premier League,Man United,Sunderland,0.572,0.239,0.189,2.12,1.08,2-1,0.618,0.581,0.467,0.379,0.153,1.57,4.33,5.5,1.67,Away win,0.037,False,True
-2026-12-30 19:30,Premier League,Newcastle,Nott'm Forest,0.507,0.219,0.273,1.72,1.15,1-0,0.545,0.56,0.359,0.432,0.209,2.1,3.5,3.4,1.8,Home win,0.066,True,True
-2026-12-30 20:15,Premier League,Aston Villa,Liverpool,0.371,0.203,0.426,1.35,1.5,1-2,0.541,0.575,0.255,0.433,0.311,2.55,3.8,2.5,1.44,Away win,0.065,True,True
-2026-12-30 20:15,Premier League,Ipswich,Chelsea,0.149,0.206,0.645,1.04,2.07,1-2,0.6,0.566,0.232,0.389,0.379,5.25,4.33,1.6,1.62,Away win,0.032,False,True
