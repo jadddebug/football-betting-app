@@ -1,5 +1,4 @@
 Date,League,Home,Away,P_Home,P_Draw,P_Away,xG_Home,xG_Away,Score,P_Over25,P_BTTS,P_HT_Home,P_HT_Draw,P_HT_Away,Odd_Home,Odd_Draw,Odd_Away,Odd_Over25,BestMarket,BestEV,ValueBet,RatingsFound
-2027-01-01 20:00,Premier League,Leeds,Everton,0.606,0.187,0.207,1.91,1.07,2-1,0.572,0.56,0.411,0.422,0.167,1.8,3.5,4.75,2.0,Over 2.5 goals,0.143,True,True
 2027-01-02 12:30,Premier League,Brighton,Man United,0.5,0.25,0.251,2.08,1.11,2-1,0.616,0.586,0.35,0.426,0.224,1.83,4.0,3.9,1.53,Draw,-0.001,False,True
 2027-01-02 15:00,Premier League,Arsenal,Ipswich,0.893,0.07,0.037,2.76,0.71,2-0,0.665,0.473,0.648,0.277,0.075,1.17,8.0,15.0,1.44,Home win,0.045,False,True
 2027-01-02 15:00,Premier League,Brentford,Crystal Palace,0.611,0.226,0.163,2.2,1.06,2-1,0.63,0.581,0.471,0.377,0.152,1.57,4.33,5.5,1.57,Over 2.5 goals,-0.011,False,True
